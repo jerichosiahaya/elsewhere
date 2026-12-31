@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#1B2440</color>
+    <color name="ink_soft">#5A6380</color>
+    <color name="ripple">#331B2440</color>
+    <color name="start">#1B2440</color>
+    <color name="stop">#C8371B</color>
+    <color name="accent">#F0603A</color>
+    <color name="on_strong">#FFFFFF</color>
+    <color name="marker_halo">#40F0603A</color>
+    <color name="marker_rim">#FFFFFF</color>
+    <color name="map_blank">#E9E6DF</color>
+    <color name="joystick_base">#CC1B2440</color>
+    <color name="joystick_ring">#99FFFFFF</color>
+    <color name="icon_background">#1B2440</color>
+</resources>

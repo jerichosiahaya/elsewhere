@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The tip of the stem is at the very bottom, which is the point that counts. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="52dp"
+    android:viewportWidth="36"
+    android:viewportHeight="52">
+    <path android:strokeColor="#1B2440" android:strokeWidth="3" android:strokeLineCap="butt"
+        android:pathData="M18,30 V52" />
+    <path android:fillColor="#F0603A" android:strokeColor="#FFFFFF" android:strokeWidth="3"
+        android:pathData="M18,3 A14,14 0 1,1 17.99,3 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M18,12 A5,5 0 1,1 17.99,12 Z" />
+</vector>

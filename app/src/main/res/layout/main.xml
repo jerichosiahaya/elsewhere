@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/map_blank">
+
+    <org.osmdroid.views.MapView
+        android:id="@+id/map"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Keeps the clock and battery readable on a busy map. -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@drawable/bg_scrim" />
+
+    <!-- Twice as high as the picture, with the picture on top, so its tip sits in the center. -->
+    <ImageView
+        android:id="@+id/pin"
+        android:layout_width="36dp"
+        android:layout_height="104dp"
+        android:layout_gravity="center"
+        android:importantForAccessibility="no"
+        android:scaleType="fitStart"
+        android:src="@drawable/ic_pin" />
+
+    <FrameLayout
+        android:id="@+id/controls"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageButton
+            android:id="@+id/places"
+            style="@style/RoundButton"
+            android:layout_gravity="top|start"
+            android:layout_margin="12dp"
+            android:contentDescription="@string/places"
+            android:src="@drawable/ic_bookmark" />
+
+        <ImageButton
+            android:id="@+id/settings"
+            style="@style/RoundButton"
+            android:layout_gravity="top|start"
+            android:layout_marginStart="72dp"
+            android:layout_marginTop="12dp"
+            android:contentDescription="@string/settings"
+            android:src="@drawable/ic_sliders" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <ImageButton
+                android:id="@+id/my_location"
+                style="@style/RoundButton"
+                android:contentDescription="@string/my_location"
+                android:src="@drawable/ic_target" />
+
+            <ImageButton
+                android:id="@+id/zoom_in"
+                style="@style/RoundButton"
+                android:layout_marginTop="12dp"
+                android:contentDescription="@string/zoom_in"
+                android:src="@drawable/ic_plus" />
+
+            <ImageButton
+                android:id="@+id/zoom_out"
+                style="@style/RoundButton"
+                android:layout_marginTop="12dp"
+                android:contentDescription="@string/zoom_out"
+                android:src="@drawable/ic_minus" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:gravity="end"
+            android:orientation="vertical"
+            android:paddingHorizontal="12dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp">
+
+            <Button
+                android:id="@+id/move_here"
+                style="@android:style/Widget.DeviceDefault.Button.Borderless"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_pill"
+                android:elevation="3dp"
+                android:paddingHorizontal="24dp"
+                android:text="@string/move_here"
+                android:textAllCaps="false"
+                android:textColor="@color/on_strong"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+            <ImageButton
+                android:id="@+id/joystick"
+                style="@style/RoundButton"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="4dp"
+                android:layout_marginBottom="12dp"
+                android:contentDescription="@string/show_joystick"
+                android:src="@drawable/ic_joystick"
+                android:tint="@color/joystick_button"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_marginEnd="12dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_card"
+                    android:elevation="3dp"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/status"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:paddingHorizontal="16dp"
+                        android:textColor="@color/ink_soft"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/coordinates"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:ellipsize="end"
+                        android:fontFeatureSettings="tnum"
+                        android:maxLines="1"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="2dp"
+                        android:textColor="@color/ink"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/toggle"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/bg_round_start"
+                    android:contentDescription="@string/start"
+                    android:elevation="4dp"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_play" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/attribution"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginTop="6dp"
+                android:background="#CCFFFFFF"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"
+                android:text="@string/attribution"
+                android:textColor="#333333"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

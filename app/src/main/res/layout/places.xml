@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+
+        <Button
+            android:id="@+id/places_save"
+            style="@style/TextButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="start|center_vertical"
+            android:text="@string/save_this_spot" />
+
+        <Button
+            android:id="@+id/places_import"
+            style="@style/TextButton"
+            android:text="@string/import_places" />
+
+        <Button
+            android:id="@+id/places_export"
+            style="@style/TextButton"
+            android:text="@string/export_places" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/places_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null" />
+
+    <TextView
+        android:id="@+id/places_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="24dp"
+        android:text="@string/no_places"
+        android:textColor="@color/ink_soft"
+        android:textSize="16sp" />
+</LinearLayout>

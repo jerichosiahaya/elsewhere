@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Elsewhere</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="status_on">Fake location on</string>
+    <string name="status_off">Fake location off</string>
+    <string name="hint_choose">Drag the map, then press start</string>
+    <string name="hint_move">Drag the map to a new spot</string>
+    <string name="hint_running">Apps see your phone here</string>
+    <string name="move_here">Move here</string>
+    <string name="my_location">My location</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="places">Saved places</string>
+    <string name="settings">Settings</string>
+    <string name="attribution">© OpenStreetMap contributors</string>
+
+    <string name="joystick">Joystick</string>
+    <string name="show_joystick">Show joystick</string>
+    <string name="hide_joystick">Hide joystick</string>
+    <string name="slower">Slower</string>
+    <string name="faster">Faster</string>
+    <string name="drag_joystick">Drag to move the joystick</string>
+    <string name="speed_kmh">%1$d km/h</string>
+
+    <string name="setup_title">Choose Elsewhere as mock location app</string>
+    <string name="setup_pick_app">In Developer options, tap Select mock location app and pick Elsewhere. Then come back and press start.</string>
+    <string name="setup_developer_options">Developer options are off on this phone.\n\n1. In About phone, open Software information if you see it.\n2. Tap Build number seven times.\n3. Come back and press start for the last step.</string>
+    <string name="overlay_title">Allow the joystick over other apps</string>
+    <string name="overlay_message">Find Elsewhere in the list and turn on Appear on top. Then press the joystick button again.</string>
+    <string name="open_settings">Open settings</string>
+
+    <string name="go_to_coordinates">Go to coordinates</string>
+    <string name="coordinates_hint">-6.175392, 106.827153</string>
+    <string name="coordinates_wrong">Type latitude, then longitude, like -6.175392, 106.827153</string>
+    <string name="go">Go</string>
+
+    <string name="save_this_spot">Save this spot</string>
+    <string name="import_places">Import</string>
+    <string name="export_places">Export</string>
+    <string name="no_places">No saved places yet.</string>
+    <string name="place_name">Name</string>
+    <string name="place_actions">Rename or delete</string>
+    <string name="save">Save</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <plurals name="imported">
+        <item quantity="one">Added %1$d place</item>
+        <item quantity="other">Added %1$d places</item>
+    </plurals>
+    <plurals name="exported">
+        <item quantity="one">Exported %1$d place</item>
+        <item quantity="other">Exported %1$d places</item>
+    </plurals>
+    <string name="import_failed">Couldn\'t read that file. Pick a GPX file.</string>
+    <string name="export_failed">Couldn\'t save the file. Try another folder.</string>
+
+    <string name="accuracy">Accuracy in meters</string>
+    <string name="altitude">Altitude in meters</string>
+    <string name="accuracy_range">Use a number from 1 to 5000</string>
+    <string name="altitude_range">Use a number from -500 to 20000</string>
+
+    <string name="finding_you">Finding your real location</string>
+    <string name="location_off">Location is off. Turn it on in quick settings.</string>
+    <string name="location_not_found">Couldn\'t find your location. Try again near a window.</string>
+    <string name="location_denied">Allow location for Elsewhere in settings to use this button.</string>
+    <string name="cannot_open">This phone has no app to open that.</string>
+
+    <string name="channel_running">Fake location is on</string>
+    <string name="channel_problems">Problems</string>
+    <string name="notification_title">Fake location is on</string>
+    <string name="problem_title">Fake location is off</string>
+    <string name="problem_not_mock_app">Choose Elsewhere as the mock location app in Developer options, then start again.</string>
+    <string name="problem_background">Android didn\'t allow a start from the background. Open Elsewhere and press start.</string>
+    <string name="problem_unsupported">This phone refused the simulated location.</string>
+
+    <string name="widget_label">Elsewhere on and off</string>
+    <string name="widget_no_position">Open the app to choose a spot</string>
+</resources>
