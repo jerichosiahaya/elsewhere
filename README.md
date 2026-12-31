@@ -49,7 +49,10 @@ adb shell am start-foreground-service -n $SERVICE -a app.elsewhere.STOP
 
 Send START again with other coordinates to move. Ordinary apps can't send these commands.
 
-## Credits
+## License
 
-Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. Map view by
-[osmdroid](https://github.com/osmdroid/osmdroid), Apache License 2.0.
+[MIT](LICENSE).
+
+The app includes [osmdroid](https://github.com/osmdroid/osmdroid) and the Kotlin standard library, both under the Apache
+License 2.0. The full texts are in [licenses.txt](app/src/main/assets/licenses.txt), which is also inside the APK.
+Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, under the Open Database License.
